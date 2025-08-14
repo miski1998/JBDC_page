@@ -1,0 +1,25 @@
+/* Hexágonos */
+.clip-hexagon {
+  clip-path: polygon(
+    25% 0%, 75% 0%,
+    100% 50%, 75% 100%,
+    25% 100%, 0% 50%
+  );
+}
+
+.clip-heart {
+  clip-path: polygon(
+    50% 20%,
+    61% 0%,
+    80% 0%,
+    100% 20%,
+    100% 45%,
+    50% 100%,
+    0% 45%,
+    0% 20%,
+    20% 0%,
+    39% 0%
+  );
+  transform: scale(1.3);
+  transform-origin: center;
+}

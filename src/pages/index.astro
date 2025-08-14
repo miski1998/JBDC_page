@@ -1,0 +1,51 @@
+---
+// src/pages/index.astro
+import '../styles/global.css';
+import Navbar from '../components/Navbar.astro';
+import Hero from '../components/Hero.astro';
+import Conocenos from '../components/Conocenos.astro';
+import Recursos from '../components/Recursos.astro';
+import Actividades from '../components/Actividades.astro';
+import BuzonPeticiones from '../components/BuzonPeticiones.astro';
+import Contacto from '../components/Contacto.astro';
+---
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Jóvenes de Bodas de Caná</title>
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+		<!-- <link rel="stylesheet" href="styles/global.css"> -->
+
+	</head>
+	<body class="font-sans">
+		<Navbar />
+		<Hero />
+
+		<main class="container mx-auto px-4">
+			
+			<section id="conocenos" class="pt-40 py-16 bg-white">
+				<Conocenos />
+			</section>
+
+			<section id="recursos" class="pt-40 py-16">
+				<Recursos />
+			</section>
+
+			<section id="actividades" class="pt-40 py-16">
+				<Actividades />
+			</section>
+
+			<section id="buzon" class="pt-40 py-16">
+				<BuzonPeticiones />
+			</section>
+
+			<section id="contacto" class="py-16">
+				<Contacto />
+			</section>
+		</main>
+		
+  </body>
+  <footer class="bg-gray-800 text-white py-4 text-center">
+	<p>&copy; 2025 Jóvenes de Bodas de Caná. Todos los derechos reservados.</p>
+</html>

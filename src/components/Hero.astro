@@ -1,0 +1,23 @@
+---
+// src/components/Hero.astro
+---
+<section
+  class="relative h-screen flex flex-col justify-center items-center text-center text-white"
+  style="background-image: url('/images/fondo.jpg'); background-size: cover; background-position: center;">
+  
+  <!-- Capa oscura encima del fondo -->
+  <div class="absolute inset-0 bg-black opacity-70"></div>
+
+  <!-- Contenido encima de la capa -->
+  <div class="relative z-10">
+    <h1 class="text-7xl md:text-9xl font-extrabold drop-shadow-lg"
+        style="text-shadow: 3px 3px red, -3px -3px cyan;">
+      JÓVENES DE <br /> BODAS DE CANÁ
+    </h1>
+    <p class="text-xl mt-4 font-light tracking-widest">“Jóvenes evangelizando jóvenes”</p>
+    <a href="https://script.google.com/macros/s/AKfycbwYLubnPlrFa3ouXdHlpQDxoeqyBj5s6faYyFINrzdwYnqTdhh0WeFxhGXCcjQ-8QleQQ/exec" class="mt-6 inline-block px-8 py-3 border-2 border-white rounded-full font-semibold hover:bg-white hover:text-black transition">
+      Iniciar Sesión
+    </a>
+    <p class="mt-8 text-lg italic">Te esperamos<br />Sab 4:30 PM</p>
+  </div>
+</section>
